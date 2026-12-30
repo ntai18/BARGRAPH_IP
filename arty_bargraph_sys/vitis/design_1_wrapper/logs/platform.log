@@ -1,0 +1,1247 @@
+TRACE::2026-12-28.22:01:36::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:36::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:36::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Do not have an existing db opened. 
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened new HwDB with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	""
+}
+TRACE::2026-12-28.22:01:38::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper"
+		}]
+}
+TRACE::2026-12-28.22:01:38::SCWPlatform::Boot application domains not present, creating them
+TRACE::2026-12-28.22:01:38::SCWPlatform::Pure FPGA device, no boot application will be created.
+TRACE::2026-12-28.22:01:38::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper"
+		}]
+}
+TRACE::2026-12-28.22:01:38::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper"
+		}]
+}
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:38::SCWDomain::checking for install qemu data   : 
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:38::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::DEBUG:  swdes dump  
+TRACE::2026-12-28.22:01:38::SCWMssOS::No sw design opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::mss does not exists at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::Creating sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::Adding the swdes entry, created swdb D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss with des name D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::updating the scw layer changes to swdes at   D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::Writing mss at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::Completed writing the mss file at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-12-28.22:01:38::SCWMssOS::Picking up changes from newly written mss file into SCW Layer. 
+TRACE::2026-12-28.22:01:38::SCWMssOS::Updated the changes from newly written mss file into SCW Layer. 
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:38::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss||
+
+TRACE::2026-12-28.22:01:38::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:38::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss||
+
+TRACE::2026-12-28.22:01:38::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:38::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss||
+
+TRACE::2026-12-28.22:01:38::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.1",
+					"mssFile":	"",
+					"md5Digest":	"",
+					"compatibleApp":	"hello_world",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:38::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:38::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:38::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss||
+
+TRACE::2026-12-28.22:01:38::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:38::SCWMssOS::Completed writing the mss file at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-12-28.22:01:38::SCWMssOS::Forcing BSP Sources regeneration.
+LOG::2026-12-28.22:01:39::SCWPlatform::Started generating the artifacts platform design_1_wrapper
+TRACE::2026-12-28.22:01:39::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-12-28.22:01:39::SCWPlatform::Started generating the artifacts for system configuration design_1_wrapper
+LOG::2026-12-28.22:01:39::SCWSystem::Checking the domain standalone_domain
+LOG::2026-12-28.22:01:39::SCWSystem::Not a boot domain 
+LOG::2026-12-28.22:01:39::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-12-28.22:01:39::SCWDomain::Generating domain artifcats
+TRACE::2026-12-28.22:01:39::SCWMssOS::Generating standalone artifcats
+TRACE::2026-12-28.22:01:39::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss||
+
+KEYINFO::2026-12-28.22:01:39::SCWMssOS::Could not open the swdb for D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+KEYINFO::2026-12-28.22:01:39::SCWMssOS::Could not open the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+ERROR: [Hsi 55-1558] Software Design D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss is not found
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Cleared the swdb table entry
+TRACE::2026-12-28.22:01:39::SCWMssOS::No sw design opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::mss exists loading the mss file  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::Opened the sw design from mss  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::Adding the swdes entry D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss with des name system
+TRACE::2026-12-28.22:01:39::SCWMssOS::updating the scw layer about changes
+TRACE::2026-12-28.22:01:39::SCWMssOS::Opened the sw design.  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::Completed writing the mss file at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-12-28.22:01:39::SCWMssOS::Mss edits present, copying mssfile into export location D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-12-28.22:01:39::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-12-28.22:01:39::SCWDomain::Skipping the build for domain :  standalone_domain
+TRACE::2026-12-28.22:01:39::SCWMssOS::skipping the bsp build ... 
+TRACE::2026-12-28.22:01:39::SCWMssOS::Copying to export directory.
+TRACE::2026-12-28.22:01:39::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-12-28.22:01:39::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-12-28.22:01:39::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-12-28.22:01:39::SCWSystem::Completed Processing the sysconfig design_1_wrapper
+LOG::2026-12-28.22:01:39::SCWPlatform::Completed generating the artifacts for system configuration design_1_wrapper
+TRACE::2026-12-28.22:01:39::SCWPlatform::Started preparing the platform 
+TRACE::2026-12-28.22:01:39::SCWSystem::Writing the bif file for system config design_1_wrapper
+TRACE::2026-12-28.22:01:39::SCWSystem::dir created 
+TRACE::2026-12-28.22:01:39::SCWSystem::Writing the bif 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Started writing the spfm file 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Completed generating the platform
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.1",
+					"mssFile":	"",
+					"md5Digest":	"cb005418e939af1796141e34ee95197a",
+					"compatibleApp":	"hello_world",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-12-28.22:01:39::SCWPlatform::updated the xpfm file.
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.1",
+					"mssFile":	"",
+					"md5Digest":	"cb005418e939af1796141e34ee95197a",
+					"compatibleApp":	"hello_world",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.1",
+					"mssFile":	"",
+					"md5Digest":	"cb005418e939af1796141e34ee95197a",
+					"compatibleApp":	"hello_world",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+LOG::2026-12-28.22:01:39::SCWPlatform::Started generating the artifacts platform design_1_wrapper
+TRACE::2026-12-28.22:01:39::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-12-28.22:01:39::SCWPlatform::Started generating the artifacts for system configuration design_1_wrapper
+LOG::2026-12-28.22:01:39::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-12-28.22:01:39::SCWDomain::Generating domain artifcats
+TRACE::2026-12-28.22:01:39::SCWMssOS::Generating standalone artifcats
+TRACE::2026-12-28.22:01:39::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::Completed writing the mss file at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-12-28.22:01:39::SCWMssOS::Mss edits present, copying mssfile into export location D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-12-28.22:01:39::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-12-28.22:01:39::SCWDomain::Building the domain as part of full build :  standalone_domain
+TRACE::2026-12-28.22:01:39::SCWMssOS::skipping the bsp build ... 
+TRACE::2026-12-28.22:01:39::SCWMssOS::Copying to export directory.
+TRACE::2026-12-28.22:01:39::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-12-28.22:01:39::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-12-28.22:01:39::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-12-28.22:01:39::SCWSystem::Completed Processing the sysconfig design_1_wrapper
+LOG::2026-12-28.22:01:39::SCWPlatform::Completed generating the artifacts for system configuration design_1_wrapper
+TRACE::2026-12-28.22:01:39::SCWPlatform::Started preparing the platform 
+TRACE::2026-12-28.22:01:39::SCWSystem::Writing the bif file for system config design_1_wrapper
+TRACE::2026-12-28.22:01:39::SCWSystem::dir created 
+TRACE::2026-12-28.22:01:39::SCWSystem::Writing the bif 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Started writing the spfm file 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-12-28.22:01:39::SCWPlatform::Completed generating the platform
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:01:39::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:01:39::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:01:39::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:01:39::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:01:39::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.1",
+					"mssFile":	"",
+					"md5Digest":	"cb005418e939af1796141e34ee95197a",
+					"compatibleApp":	"hello_world",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-12-28.22:01:39::SCWPlatform::updated the xpfm file.
+TRACE::2026-12-28.22:05:05::SCWMssOS::cleaning the bsp 
+TRACE::2026-12-28.22:05:05::SCWMssOS::System Command Ran  D: & cd  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp & make clean 
+TRACE::2026-12-28.22:05:05::SCWMssOS::make -C microblaze_0/libsrc/bargraph_ip_v1_0/src -s clean 
+
+ERROR::2026-12-28.22:05:05::SCWSystem::Error in Processing the domain standalone_domain
+LOG::2026-12-28.22:05:14::SCWPlatform::Started generating the artifacts platform design_1_wrapper
+TRACE::2026-12-28.22:05:14::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-12-28.22:05:14::SCWPlatform::Started generating the artifacts for system configuration design_1_wrapper
+LOG::2026-12-28.22:05:14::SCWSystem::Checking the domain standalone_domain
+LOG::2026-12-28.22:05:14::SCWSystem::Not a boot domain 
+LOG::2026-12-28.22:05:14::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-12-28.22:05:14::SCWDomain::Generating domain artifcats
+TRACE::2026-12-28.22:05:14::SCWMssOS::Generating standalone artifcats
+TRACE::2026-12-28.22:05:14::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-12-28.22:05:14::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:14::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:14::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:14::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:05:14::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:14::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:05:14::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:05:14::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:05:14::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:05:14::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:14::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:14::SCWMssOS::Completed writing the mss file at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-12-28.22:05:14::SCWMssOS::Mss edits present, copying mssfile into export location D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:14::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-12-28.22:05:14::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-12-28.22:05:14::SCWDomain::Building the domain as part of full build :  standalone_domain
+TRACE::2026-12-28.22:05:14::SCWMssOS::doing bsp build ... 
+TRACE::2026-12-28.22:05:14::SCWMssOS::System Command Ran  D: & cd  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp & make 
+TRACE::2026-12-28.22:05:14::SCWMssOS::"Running Make include in microblaze_0/libsrc/bargraph_ip_v1_0/src"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::make -C microblaze_0/libsrc/bargraph_ip_v1_0/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "
+TRACE::2026-12-28.22:05:14::SCWMssOS::COMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections
+TRACE::2026-12-28.22:05:14::SCWMssOS:: -Wall -Wextra"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::"Running Make include in microblaze_0/libsrc/bram_v4_3/src"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_3/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-12-28.22:05:14::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-12-28.22:05:14::SCWMssOS::-Wextra"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::"Running Make include in microblaze_0/libsrc/cpu_v2_10/src"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_10/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-12-28.22:05:14::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-12-28.22:05:14::SCWMssOS::-Wextra"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::"Running Make include in microblaze_0/libsrc/standalone_v7_1/src"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::make -C microblaze_0/libsrc/standalone_v7_1/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "C
+TRACE::2026-12-28.22:05:14::SCWMssOS::OMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections 
+TRACE::2026-12-28.22:05:14::SCWMssOS::-Wall -Wextra"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::"Running Make include in microblaze_0/libsrc/uartlite_v3_3/src"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_3/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COM
+TRACE::2026-12-28.22:05:14::SCWMssOS::PILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -W
+TRACE::2026-12-28.22:05:14::SCWMssOS::all -Wextra"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::"Running Make libs in microblaze_0/libsrc/bargraph_ip_v1_0/src"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::make -C microblaze_0/libsrc/bargraph_ip_v1_0/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COM
+TRACE::2026-12-28.22:05:14::SCWMssOS::PILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -W
+TRACE::2026-12-28.22:05:14::SCWMssOS::all -Wextra"
+
+TRACE::2026-12-28.22:05:14::SCWMssOS::"Compiling bargraph_ip..."
+
+TRACE::2026-12-28.22:05:15::SCWMssOS::"Running Make libs in microblaze_0/libsrc/bram_v4_3/src"
+
+TRACE::2026-12-28.22:05:15::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_3/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-12-28.22:05:15::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-12-28.22:05:15::SCWMssOS::xtra"
+
+TRACE::2026-12-28.22:05:15::SCWMssOS::"Compiling bram"
+
+TRACE::2026-12-28.22:05:16::SCWMssOS::"Running Make libs in microblaze_0/libsrc/cpu_v2_10/src"
+
+TRACE::2026-12-28.22:05:16::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_10/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-12-28.22:05:16::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-12-28.22:05:16::SCWMssOS::xtra"
+
+TRACE::2026-12-28.22:05:16::SCWMssOS::"Compiling cpu"
+
+TRACE::2026-12-28.22:05:16::SCWMssOS::"Running Make libs in microblaze_0/libsrc/standalone_v7_1/src"
+
+TRACE::2026-12-28.22:05:16::SCWMssOS::make -C microblaze_0/libsrc/standalone_v7_1/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMP
+TRACE::2026-12-28.22:05:16::SCWMssOS::ILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wa
+TRACE::2026-12-28.22:05:16::SCWMssOS::ll -Wextra"
+
+TRACE::2026-12-28.22:05:16::SCWMssOS::"Compiling standalone";
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::"Running Make libs in microblaze_0/libsrc/uartlite_v3_3/src"
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_3/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPIL
+TRACE::2026-12-28.22:05:19::SCWMssOS::ER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall
+TRACE::2026-12-28.22:05:19::SCWMssOS:: -Wextra"
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::"Compiling uartlite"
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::'Finished building libraries'
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::Copying to export directory.
+TRACE::2026-12-28.22:05:19::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-12-28.22:05:19::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-12-28.22:05:19::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-12-28.22:05:19::SCWSystem::Completed Processing the sysconfig design_1_wrapper
+LOG::2026-12-28.22:05:19::SCWPlatform::Completed generating the artifacts for system configuration design_1_wrapper
+TRACE::2026-12-28.22:05:19::SCWPlatform::Started preparing the platform 
+TRACE::2026-12-28.22:05:19::SCWSystem::Writing the bif file for system config design_1_wrapper
+TRACE::2026-12-28.22:05:19::SCWSystem::dir created 
+TRACE::2026-12-28.22:05:19::SCWSystem::Writing the bif 
+TRACE::2026-12-28.22:05:19::SCWPlatform::Started writing the spfm file 
+TRACE::2026-12-28.22:05:19::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-12-28.22:05:19::SCWPlatform::Completed generating the platform
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:05:19::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:19::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:05:19::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:19::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:05:19::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:19::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:19::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.1",
+					"mssFile":	"",
+					"md5Digest":	"cb005418e939af1796141e34ee95197a",
+					"compatibleApp":	"hello_world",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-12-28.22:05:19::SCWPlatform::updated the xpfm file.
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-28.22:05:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-28.22:05:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-28.22:05:19::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-28.22:05:19::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-28.22:05:19::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:16::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:16::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:16::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Do not have an existing db opened. 
+TRACE::2026-12-29.10:18:19::SCWPlatform::Opened new HwDB with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWReader::Active system found as  design_1_wrapper
+TRACE::2026-12-29.10:18:19::SCWReader::Handling sysconfig design_1_wrapper
+TRACE::2026-12-29.10:18:19::SCWDomain::checking for install qemu data   : 
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-29.10:18:19::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:19::SCWMssOS::DEBUG:  swdes dump  
+TRACE::2026-12-29.10:18:19::SCWMssOS::No sw design opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:19::SCWMssOS::mss exists loading the mss file  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:19::SCWMssOS::Opened the sw design from mss  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:19::SCWMssOS::Adding the swdes entry D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss with des name system
+TRACE::2026-12-29.10:18:19::SCWMssOS::updating the scw layer about changes
+TRACE::2026-12-29.10:18:19::SCWMssOS::Opened the sw design.  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:19::SCWReader::Adding prebuilt librarypaths as   
+TRACE::2026-12-29.10:18:19::SCWReader::Adding prebuilt incpaths  as   
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:19::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-29.10:18:19::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-29.10:18:19::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:19::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-29.10:18:19::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:19::SCWReader::No isolation master present  
+TRACE::2026-12-29.10:18:19::SCWMssOS::cleaning the bsp 
+TRACE::2026-12-29.10:18:19::SCWMssOS::System Command Ran  D: & cd  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp & make clean 
+TRACE::2026-12-29.10:18:19::SCWMssOS::make -C microblaze_0/libsrc/bargraph_ip_v1_0/src -s clean 
+
+ERROR::2026-12-29.10:18:19::SCWSystem::Error in Processing the domain standalone_domain
+LOG::2026-12-29.10:18:24::SCWPlatform::Started generating the artifacts platform design_1_wrapper
+TRACE::2026-12-29.10:18:24::SCWPlatform::Sanity checking of platform is completed
+LOG::2026-12-29.10:18:24::SCWPlatform::Started generating the artifacts for system configuration design_1_wrapper
+LOG::2026-12-29.10:18:24::SCWSystem::Checking the domain standalone_domain
+LOG::2026-12-29.10:18:24::SCWSystem::Not a boot domain 
+LOG::2026-12-29.10:18:24::SCWSystem::Started Processing the domain standalone_domain
+TRACE::2026-12-29.10:18:24::SCWDomain::Generating domain artifcats
+TRACE::2026-12-29.10:18:24::SCWMssOS::Generating standalone artifcats
+TRACE::2026-12-29.10:18:24::SCWMssOS:: Copying the user libraries. 
+TRACE::2026-12-29.10:18:24::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:24::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:24::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:24::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:24::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:24::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:24::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:24::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-29.10:18:24::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-29.10:18:24::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:24::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:24::SCWMssOS::Completed writing the mss file at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp
+TRACE::2026-12-29.10:18:24::SCWMssOS::Mss edits present, copying mssfile into export location D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:24::SCWMssOS::bsp generated is upto date with the mss file. Skipping bsp generation.
+TRACE::2026-12-29.10:18:24::SCWMssOS::BSP is already built. skipping the bsp build ... 
+TRACE::2026-12-29.10:18:24::SCWDomain::Building the domain as part of full build :  standalone_domain
+TRACE::2026-12-29.10:18:24::SCWMssOS::doing bsp build ... 
+TRACE::2026-12-29.10:18:24::SCWMssOS::System Command Ran  D: & cd  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp & make 
+TRACE::2026-12-29.10:18:24::SCWMssOS::"Running Make include in microblaze_0/libsrc/bargraph_ip_v1_0/src"
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::make -C microblaze_0/libsrc/bargraph_ip_v1_0/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "
+TRACE::2026-12-29.10:18:24::SCWMssOS::COMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections
+TRACE::2026-12-29.10:18:24::SCWMssOS:: -Wall -Wextra"
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::"Running Make include in microblaze_0/libsrc/bram_v4_3/src"
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_3/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-12-29.10:18:24::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-12-29.10:18:24::SCWMssOS::-Wextra"
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::"Running Make include in microblaze_0/libsrc/cpu_v2_10/src"
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_10/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILE
+TRACE::2026-12-29.10:18:24::SCWMssOS::R_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall 
+TRACE::2026-12-29.10:18:24::SCWMssOS::-Wextra"
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::"Running Make include in microblaze_0/libsrc/standalone_v7_1/src"
+
+TRACE::2026-12-29.10:18:24::SCWMssOS::make -C microblaze_0/libsrc/standalone_v7_1/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "C
+TRACE::2026-12-29.10:18:24::SCWMssOS::OMPILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections 
+TRACE::2026-12-29.10:18:24::SCWMssOS::-Wall -Wextra"
+
+TRACE::2026-12-29.10:18:25::SCWMssOS::"Running Make include in microblaze_0/libsrc/uartlite_v3_3/src"
+
+TRACE::2026-12-29.10:18:25::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_3/src -s include  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COM
+TRACE::2026-12-29.10:18:25::SCWMssOS::PILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -W
+TRACE::2026-12-29.10:18:25::SCWMssOS::all -Wextra"
+
+TRACE::2026-12-29.10:18:25::SCWMssOS::"Running Make libs in microblaze_0/libsrc/bargraph_ip_v1_0/src"
+
+TRACE::2026-12-29.10:18:25::SCWMssOS::make -C microblaze_0/libsrc/bargraph_ip_v1_0/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COM
+TRACE::2026-12-29.10:18:25::SCWMssOS::PILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -W
+TRACE::2026-12-29.10:18:25::SCWMssOS::all -Wextra"
+
+TRACE::2026-12-29.10:18:25::SCWMssOS::"Compiling bargraph_ip..."
+
+TRACE::2026-12-29.10:18:26::SCWMssOS::"Running Make libs in microblaze_0/libsrc/bram_v4_3/src"
+
+TRACE::2026-12-29.10:18:26::SCWMssOS::make -C microblaze_0/libsrc/bram_v4_3/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-12-29.10:18:26::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-12-29.10:18:26::SCWMssOS::xtra"
+
+TRACE::2026-12-29.10:18:26::SCWMssOS::"Compiling bram"
+
+TRACE::2026-12-29.10:18:27::SCWMssOS::"Running Make libs in microblaze_0/libsrc/cpu_v2_10/src"
+
+TRACE::2026-12-29.10:18:27::SCWMssOS::make -C microblaze_0/libsrc/cpu_v2_10/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPILER_F
+TRACE::2026-12-29.10:18:27::SCWMssOS::LAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall -We
+TRACE::2026-12-29.10:18:27::SCWMssOS::xtra"
+
+TRACE::2026-12-29.10:18:27::SCWMssOS::"Compiling cpu"
+
+TRACE::2026-12-29.10:18:27::SCWMssOS::"Running Make libs in microblaze_0/libsrc/standalone_v7_1/src"
+
+TRACE::2026-12-29.10:18:27::SCWMssOS::make -C microblaze_0/libsrc/standalone_v7_1/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMP
+TRACE::2026-12-29.10:18:27::SCWMssOS::ILER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wa
+TRACE::2026-12-29.10:18:27::SCWMssOS::ll -Wextra"
+
+TRACE::2026-12-29.10:18:27::SCWMssOS::"Compiling standalone";
+
+TRACE::2026-12-29.10:18:31::SCWMssOS::"Running Make libs in microblaze_0/libsrc/uartlite_v3_3/src"
+
+TRACE::2026-12-29.10:18:31::SCWMssOS::make -C microblaze_0/libsrc/uartlite_v3_3/src -s libs  "SHELL=CMD" "COMPILER=mb-gcc" "ASSEMBLER=mb-as" "ARCHIVER=mb-ar" "COMPIL
+TRACE::2026-12-29.10:18:31::SCWMssOS::ER_FLAGS=  -O2 -c -mcpu=v11.0 -mlittle-endian -mxl-soft-mul" "EXTRA_COMPILER_FLAGS=-g -ffunction-sections -fdata-sections -Wall
+TRACE::2026-12-29.10:18:31::SCWMssOS:: -Wextra"
+
+TRACE::2026-12-29.10:18:31::SCWMssOS::"Compiling uartlite"
+
+TRACE::2026-12-29.10:18:32::SCWMssOS::'Finished building libraries'
+
+TRACE::2026-12-29.10:18:32::SCWMssOS::Copying to export directory.
+TRACE::2026-12-29.10:18:32::SCWMssOS:: Checking if to create the Supporting Applications
+TRACE::2026-12-29.10:18:32::SCWMssOS:: No Linux domain exists, trying to generate FSBL 
+LOG::2026-12-29.10:18:32::SCWSystem::Completed Processing the domain standalone_domain
+LOG::2026-12-29.10:18:32::SCWSystem::Completed Processing the sysconfig design_1_wrapper
+LOG::2026-12-29.10:18:32::SCWPlatform::Completed generating the artifacts for system configuration design_1_wrapper
+TRACE::2026-12-29.10:18:32::SCWPlatform::Started preparing the platform 
+TRACE::2026-12-29.10:18:32::SCWSystem::Writing the bif file for system config design_1_wrapper
+TRACE::2026-12-29.10:18:32::SCWSystem::dir created 
+TRACE::2026-12-29.10:18:32::SCWSystem::Writing the bif 
+TRACE::2026-12-29.10:18:32::SCWPlatform::Started writing the spfm file 
+TRACE::2026-12-29.10:18:32::SCWPlatform::Started writing the xpfm file 
+TRACE::2026-12-29.10:18:32::SCWPlatform::Completed generating the platform
+TRACE::2026-12-29.10:18:32::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:32::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:32::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:32::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-29.10:18:32::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-29.10:18:32::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:32::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-29.10:18:32::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:32::SCWWriter::formatted JSON is {
+	"platformName":	"design_1_wrapper",
+	"sprVersion":	"2.0",
+	"mode":	"gui",
+	"dsaType":	"Fixed",
+	"platformDesc":	"design_1_wrapper",
+	"platHandOff":	"<platformDir>.xsa",
+	"platIntHandOff":	"<platformDir>/hw/design_1_wrapper.xsa",
+	"deviceType":	"FPGA",
+	"platIsPrebuiltAutogen":	"false",
+	"platIsNoBootBsp":	"false",
+	"hasFsblMakeHasChanges":	"false",
+	"hasPmufwMakeHasChanges":	"false",
+	"platPreBuiltFlag":	false,
+	"platformSamplesDir":	"",
+	"platActiveSys":	"design_1_wrapper",
+	"systems":	[{
+			"systemName":	"design_1_wrapper",
+			"systemDesc":	"design_1_wrapper",
+			"sysIsBootAutoGen":	"true",
+			"systemDispName":	"design_1_wrapper",
+			"sysActiveDom":	"standalone_domain",
+			"sysDefaultDom":	"standalone_domain",
+			"domains":	[{
+					"domainName":	"standalone_domain",
+					"domainDispName":	"standalone on microblaze_0",
+					"domainDesc":	"standalone_domain",
+					"processors":	"microblaze_0",
+					"os":	"standalone",
+					"sdxOs":	"standalone",
+					"debugEnable":	"False",
+					"domRuntimes":	["cpp"],
+					"swRepo":	"",
+					"mssOsVer":	"7.1",
+					"mssFile":	"",
+					"md5Digest":	"cb005418e939af1796141e34ee95197a",
+					"compatibleApp":	"",
+					"domType":	"mssDomain",
+					"arch":	"32-bit",
+					"appSettings":	{
+						"appCompilerFlags":	"",
+						"appLinkerFlags":	""
+					},
+					"addedLibs":	[],
+					"libOptions":	{
+						"libsContainingOptions":	[]
+					},
+					"prebuiltLibs":	{
+						"prebuiltIncPath":	[],
+						"prebuiltLibPath":	[]
+					},
+					"isolation":	{
+					}
+				}]
+		}]
+}
+KEYINFO::2026-12-29.10:18:32::SCWPlatform::updated the xpfm file.
+TRACE::2026-12-29.10:18:32::SCWPlatform::Trying to open the hw design at D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform::DSA given D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform::DSA absoulate path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform::DSA directory D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw
+TRACE::2026-12-29.10:18:32::SCWPlatform:: Platform Path D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/hw/design_1_wrapper.xsa
+TRACE::2026-12-29.10:18:32::SCWPlatform:: Unique name xilinx:arty-a7-35::0.0
+TRACE::2026-12-29.10:18:32::SCWPlatform::Trying to set the existing hwdb with name design_1_wrapper_0
+TRACE::2026-12-29.10:18:32::SCWPlatform::Opened existing hwdb design_1_wrapper_0
+TRACE::2026-12-29.10:18:32::SCWPlatform::Found the Hw Db part of the input DSA
+TRACE::2026-12-29.10:18:32::SCWMssOS::Checking the sw design at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss
+TRACE::2026-12-29.10:18:32::SCWMssOS::DEBUG:  swdes dump  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss|system||
+
+TRACE::2026-12-29.10:18:32::SCWMssOS::Sw design exists and opened at  D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/microblaze_0/standalone_domain/bsp/system.mss

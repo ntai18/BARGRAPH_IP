@@ -1,0 +1,21 @@
+2026-12-30T09:02:01.729204400255-09:02:01 **** Incremental Build of configuration Debug for project bargraph ****
+000-make all 
+000-'Building file: ../src/helloworld.c'
+000-'Invoking: MicroBlaze gcc compiler'
+000-mb-gcc -Wall -O0 -g3 -c -fmessage-length=0 -MT"src/helloworld.o" -ID:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_domain/bspinclude/include -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -ffunction-sections -fdata-sections -MMD -MP -MF"src/helloworld.d" -MT"src/helloworld.o" -o "src/helloworld.o" "../src/helloworld.c"
+000-'Finished building: ../src/helloworld.c'
+000-' '
+000-'Building target: bargraph.elf'
+000-'Invoking: MicroBlaze gcc linker'
+000-mb-gcc -Wl,-T -Wl,../src/lscript.ld -LD:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/export/design_1_wrapper/sw/design_1_wrapper/standalone_domain/bsplib/lib -mlittle-endian -mcpu=v11.0 -mxl-soft-mul -Wl,--no-relax -Wl,--gc-sections -o "bargraph.elf"  ./src/helloworld.o ./src/platform.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+000-'Finished building target: bargraph.elf'
+000-' '
+000-'Invoking: MicroBlaze Print Size'
+000-mb-size bargraph.elf  |tee "bargraph.elf.size"
+000-   text	   data	    bss	    dec	    hex	filename
+000-   9432	    632	   3104	  13168	   3370	bargraph.elf
+000-'Finished building: bargraph.elf.size'
+000-' '
+00255-
+09:02:06 Build Finished (took 5s.201ms)
+

@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER bargraph_ip
+	OPTION supported_peripherals = (bargraph_ip);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = bargraph_ip;
+END DRIVER

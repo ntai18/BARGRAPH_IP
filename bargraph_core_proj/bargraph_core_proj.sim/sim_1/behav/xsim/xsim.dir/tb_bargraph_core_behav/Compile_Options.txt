@@ -1,0 +1,1 @@
+-wto "d9aca83defe64212bc19bf2ad8bfb380" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_bargraph_core_behav" "xil_defaultlib.tb_bargraph_core" "xil_defaultlib.glbl" -log "elaborate.log" 

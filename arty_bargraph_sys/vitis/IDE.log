@@ -1,0 +1,305 @@
+22:00:54 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\project\bargraph\arty_bargraph_sys\vitis\temp_xsdb_launch_script.tcl
+22:00:58 INFO  : XSCT server has started successfully.
+22:00:58 INFO  : plnx-install-location is set to ''
+22:00:59 INFO  : Registering command handlers for Vitis TCF services
+22:01:04 INFO  : Successfully done setting XSCT server connection channel  
+22:01:04 INFO  : Successfully done query RDI_DATADIR 
+22:01:04 INFO  : Successfully done setting workspace for the tool. 
+22:05:05 ERROR : Failed to openhw "D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/export/design_1_wrapper/hw/design_1_wrapper.xsa"
+Reason: ERROR: [Common 17-39] 'hsi::open_hw_design' failed due to earlier errors.
+
+22:05:05 ERROR : Failed to openhw "D:/project/bargraph/arty_bargraph_sys/vitis/design_1_wrapper/export/design_1_wrapper/hw/design_1_wrapper.xsa"
+Reason: ERROR: [Common 17-39] 'hsi::open_hw_design' failed due to earlier errors.
+
+22:05:20 INFO  : Checking for BSP changes to sync application flags for project 'bargraph'...
+09:55:22 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\project\bargraph\arty_bargraph_sys\vitis\temp_xsdb_launch_script.tcl
+09:55:26 INFO  : XSCT server has started successfully.
+09:55:26 INFO  : plnx-install-location is set to ''
+09:55:26 INFO  : Successfully done setting XSCT server connection channel  
+09:55:26 INFO  : Successfully done setting workspace for the tool. 
+09:55:27 INFO  : Registering command handlers for Vitis TCF services
+09:55:34 INFO  : Successfully done query RDI_DATADIR 
+09:56:24 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+09:56:25 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+09:56:25 INFO  : 'jtag frequency' command is executed.
+09:56:25 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+09:56:26 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+09:56:26 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+09:56:26 INFO  : Context for processor 'microblaze_0' is selected.
+09:56:26 INFO  : System reset is completed.
+09:56:29 INFO  : 'after 3000' command is executed.
+09:56:29 INFO  : Context for processor 'microblaze_0' is selected.
+09:56:30 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+09:56:30 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+09:56:30 INFO  : Memory regions updated for context MicroBlaze #0
+09:56:30 INFO  : Memory regions updated for context MicroBlaze #0
+09:56:30 INFO  : Context for processor 'microblaze_0' is selected.
+09:56:30 INFO  : 'con' command is executed.
+09:56:30 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+09:56:30 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:01:26 INFO  : Checking for BSP changes to sync application flags for project 'bargraph'...
+10:01:59 INFO  : Disconnected from the channel tcfchan#1.
+10:02:00 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+10:02:00 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+10:02:00 INFO  : 'jtag frequency' command is executed.
+10:02:00 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+10:02:01 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+10:02:01 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+10:02:01 INFO  : Context for processor 'microblaze_0' is selected.
+10:02:01 INFO  : System reset is completed.
+10:02:04 INFO  : 'after 3000' command is executed.
+10:02:04 INFO  : Context for processor 'microblaze_0' is selected.
+10:02:04 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+10:02:04 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+10:02:04 INFO  : Memory regions updated for context MicroBlaze #0
+10:02:04 INFO  : Memory regions updated for context MicroBlaze #0
+10:02:04 INFO  : Context for processor 'microblaze_0' is selected.
+10:02:04 INFO  : 'con' command is executed.
+10:02:04 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+10:02:04 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:03:01 INFO  : Disconnected from the channel tcfchan#2.
+10:03:02 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+10:03:02 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+10:03:02 INFO  : 'jtag frequency' command is executed.
+10:03:02 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+10:03:03 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+10:03:03 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+10:03:03 INFO  : Context for processor 'microblaze_0' is selected.
+10:03:03 INFO  : System reset is completed.
+10:03:06 INFO  : 'after 3000' command is executed.
+10:03:06 INFO  : Context for processor 'microblaze_0' is selected.
+10:03:06 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+10:03:06 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+10:03:07 INFO  : Memory regions updated for context MicroBlaze #0
+10:03:07 INFO  : Memory regions updated for context MicroBlaze #0
+10:03:07 INFO  : Context for processor 'microblaze_0' is selected.
+10:03:07 INFO  : 'con' command is executed.
+10:03:07 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+10:03:07 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:12:06 INFO  : Checking for BSP changes to sync application flags for project 'bargraph'...
+10:12:20 INFO  : Disconnected from the channel tcfchan#3.
+10:12:21 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+10:12:21 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+10:12:21 INFO  : 'jtag frequency' command is executed.
+10:12:21 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+10:12:23 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+10:12:23 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+10:12:23 INFO  : Context for processor 'microblaze_0' is selected.
+10:12:23 INFO  : System reset is completed.
+10:12:26 INFO  : 'after 3000' command is executed.
+10:12:26 INFO  : Context for processor 'microblaze_0' is selected.
+10:12:26 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+10:12:26 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+10:12:26 INFO  : Memory regions updated for context MicroBlaze #0
+10:12:26 INFO  : Memory regions updated for context MicroBlaze #0
+10:12:26 INFO  : Context for processor 'microblaze_0' is selected.
+10:12:26 INFO  : 'con' command is executed.
+10:12:26 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+10:12:26 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:13:01 INFO  : Checking for BSP changes to sync application flags for project 'bargraph'...
+10:13:10 INFO  : Disconnected from the channel tcfchan#4.
+10:13:11 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+10:13:11 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+10:13:11 INFO  : 'jtag frequency' command is executed.
+10:13:11 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+10:13:13 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+10:13:13 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+10:13:13 INFO  : Context for processor 'microblaze_0' is selected.
+10:13:13 INFO  : System reset is completed.
+10:13:16 INFO  : 'after 3000' command is executed.
+10:13:16 INFO  : Context for processor 'microblaze_0' is selected.
+10:13:16 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+10:13:16 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+10:13:16 INFO  : Memory regions updated for context MicroBlaze #0
+10:13:16 INFO  : Memory regions updated for context MicroBlaze #0
+10:13:16 INFO  : Context for processor 'microblaze_0' is selected.
+10:13:16 INFO  : 'con' command is executed.
+10:13:16 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+10:13:16 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:18:32 INFO  : Checking for BSP changes to sync application flags for project 'bargraph'...
+10:18:40 INFO  : Disconnected from the channel tcfchan#5.
+10:18:41 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+10:18:41 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+10:18:41 INFO  : 'jtag frequency' command is executed.
+10:18:41 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+10:18:42 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+10:18:42 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+10:18:42 INFO  : Context for processor 'microblaze_0' is selected.
+10:18:42 INFO  : System reset is completed.
+10:18:45 INFO  : 'after 3000' command is executed.
+10:18:45 INFO  : Context for processor 'microblaze_0' is selected.
+10:18:45 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+10:18:45 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+10:18:45 INFO  : Memory regions updated for context MicroBlaze #0
+10:18:45 INFO  : Memory regions updated for context MicroBlaze #0
+10:18:45 INFO  : Context for processor 'microblaze_0' is selected.
+10:18:45 INFO  : 'con' command is executed.
+10:18:45 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+10:18:45 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:21:46 INFO  : Disconnected from the channel tcfchan#8.
+10:21:47 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+10:21:47 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+10:21:47 INFO  : 'jtag frequency' command is executed.
+10:21:47 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+10:21:49 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+10:21:49 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+10:21:49 INFO  : Context for processor 'microblaze_0' is selected.
+10:21:49 INFO  : System reset is completed.
+10:21:52 INFO  : 'after 3000' command is executed.
+10:21:52 INFO  : Context for processor 'microblaze_0' is selected.
+10:21:52 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+10:21:52 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+10:21:52 INFO  : Memory regions updated for context MicroBlaze #0
+10:21:52 INFO  : Memory regions updated for context MicroBlaze #0
+10:21:52 INFO  : Context for processor 'microblaze_0' is selected.
+10:21:52 INFO  : 'con' command is executed.
+10:21:52 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+10:21:52 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:22:46 INFO  : Disconnected from the channel tcfchan#9.
+10:22:47 INFO  : Connected to target on host '127.0.0.1' and port '3121'.
+10:22:47 INFO  : Jtag cable 'Digilent Arty 210319A277E0A' is selected.
+10:22:47 INFO  : 'jtag frequency' command is executed.
+10:22:47 INFO  : 'targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0' command is executed.
+10:22:48 INFO  : FPGA configured successfully with bitstream "D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit"
+10:22:48 INFO  : 'configparams mdm-detect-bscan-mask 2' command is executed.
+10:22:48 INFO  : Context for processor 'microblaze_0' is selected.
+10:22:48 INFO  : System reset is completed.
+10:22:51 INFO  : 'after 3000' command is executed.
+10:22:51 INFO  : Context for processor 'microblaze_0' is selected.
+10:22:51 INFO  : The application 'D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf' is downloaded to processor 'microblaze_0'.
+10:22:51 INFO  : ----------------XSDB Script----------------
+connect -url tcp:127.0.0.1:3121
+targets -set -filter {jtag_cable_name =~ "Digilent Arty 210319A277E0A" && level==0} -index 0
+fpga -file D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/_ide/bitstream/design_1_wrapper.bit
+configparams mdm-detect-bscan-mask 2
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+rst -system
+after 3000
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+dow D:/project/bargraph/arty_bargraph_sys/vitis/bargraph/Debug/bargraph.elf
+----------------End of Script----------------
+
+10:22:51 INFO  : Memory regions updated for context MicroBlaze #0
+10:22:51 INFO  : Memory regions updated for context MicroBlaze #0
+10:22:51 INFO  : Context for processor 'microblaze_0' is selected.
+10:22:51 INFO  : 'con' command is executed.
+10:22:51 INFO  : ----------------XSDB Script (After Launch)----------------
+targets -set -nocase -filter {name =~ "*microblaze*#0" && bscan=="USER2" }
+con
+----------------End of Script----------------
+
+10:22:51 INFO  : Launch script is exported to file 'D:\project\bargraph\arty_bargraph_sys\vitis\.sdk\launch_scripts\single_application_debug\debugger_bargraph-default.tcl'
+10:24:08 INFO  : Disconnected from the channel tcfchan#10.
+09:01:32 INFO  : Launching XSCT server: xsct.bat -n  -interactive D:\project\bargraph\arty_bargraph_sys\vitis\temp_xsdb_launch_script.tcl
+09:01:37 INFO  : XSCT server has started successfully.
+09:01:37 INFO  : plnx-install-location is set to ''
+09:01:37 INFO  : Successfully done setting XSCT server connection channel  
+09:01:37 INFO  : Successfully done setting workspace for the tool. 
+09:01:38 INFO  : Registering command handlers for Vitis TCF services
+09:01:47 INFO  : Successfully done query RDI_DATADIR 
+09:02:01 INFO  : Checking for BSP changes to sync application flags for project 'bargraph'...
