@@ -9,4 +9,4 @@ Thiết kế và đóng gói lõi IP `bargraph_ip` chuẩn AXI4-Lite hiển th�
 
 ## Link Báo cáo & Demo
 - **Báo cáo PDF:** [BaoCao_DeTai24_DT070140.pdf](./BaoCao_DeTai24_DT070140.pdf)
-- **Video / Sản phẩm Demo:** [Link Demo](DÁN_LINK_DEMO_VÀO_ĐÂY)
+- **Video / Sản phẩm Demo:** [Link Demo](https://private-user-images.githubusercontent.com/214379226/765674259-fa6823ee-457e-4662-9eec-74349c2b5514.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTg2MjYxMjcsIm5iZiI6MTc5ODYyNTgyNywicGF0aCI6Ii8yMTQzNzkyMjYvNzY1Njc0MjU5LWZhNjgyM2VlLTQ1N2UtNDY2Mi05ZWVjLTc0MzQ5YzJiNTUxNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjMwJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIzMFQxMDE3MDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZjliYTkzZmQ0NjIxOTNmMzlhNTc5MDc5MjBjZTZlMjE4Y2Y5ODg5NjNmMTdlOTk4OThmYzRhYmVjZDI1MDk0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9aW1hZ2UlMkZwbmcifQ.wOLYCtQOprVTaPC-ueqzkGP6vd4m-ItnAyOvcAxQxvc)
